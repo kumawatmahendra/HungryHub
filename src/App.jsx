@@ -1,6 +1,6 @@
 import React from 'react'
-import Header from './Component/Header'
-import Body from './Component/Body'
+import Header from './Components/Header'
+import Body from './Components/Body'
 import './App.css'
 
 function App() {

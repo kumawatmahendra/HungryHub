@@ -1,0 +1,1 @@
+// const CDN_URL = `https://picsum.photos/seed/${id}/508/320`
