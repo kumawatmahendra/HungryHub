@@ -1,16 +1,66 @@
-# React + Vite
+Hungry Hub
+vite
+Dev Build
+Local server
+HMR (Hot Module Replacement)
+File Watching Algorithem -Written in c++
+Caching -Faster Builds
+Image Optimization
+Minification
+Bundling
+Compress
+cansitant Hashing
+Code Spliting
+Differential Bundling - It Give Support Older Browsers Like Internet-Explorar etc
+Diagnostic
+Error Handling
+HTTPS Feature
+My Food Dilivery App
+Header
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+logo
+Nav bar
+Body
 
-Currently, two official plugins are available:
+Search bar
+Restorent div
+Restorent Card
+Footer
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Copy right
+Adresss
+Links
+Two Tpye Of Import/Export
+1- Default Import/Export
 
-## React Compiler
+1-Import Component from "path of the component"
+Export default
+2- Named Import/Export -Import {Component} from "path -Export const component;
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# React Hooks
+(Normal JS Utility-Function)
 
-## Expanding the Oxlint configuration
+- useState() - SuperPower State Variable in React
+- useEffect()
+2 types of Routing in web app
+- vClient side routing
+- Server side routing
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+These all are same thing for some process to breck down app small logical chunks.
+Chunking
+Code Spliting
+Lazy Loading
+Ondemand Loading
+Dynamic Bundling
+Dynamic Import
+Redux ToolKit
+Install @reduxjs/toolkit and react-redux
+Build oue Store(redux store)
+Connect our store to our app
+Create Slice (cart slice)
+Dispatch (Action)
+Selector
+Types of testing (developer)
+Unit Testing
+Integration Testing
+End to End Testing - e2e testing
