@@ -38,29 +38,31 @@ Export default
 2- Named Import/Export -Import {Component} from "path -Export const component;
 
 # React Hooks
+
 (Normal JS Utility-Function)
 
 - useState() - SuperPower State Variable in React
 - useEffect()
-2 types of Routing in web app
+  2 types of Routing in web app
 - vClient side routing
 - Server side routing
 
 These all are same thing for some process to breck down app small logical chunks.
-Chunking
-Code Spliting
-Lazy Loading
-Ondemand Loading
-Dynamic Bundling
-Dynamic Import
-Redux ToolKit
-Install @reduxjs/toolkit and react-redux
-Build oue Store(redux store)
-Connect our store to our app
-Create Slice (cart slice)
-Dispatch (Action)
-Selector
-Types of testing (developer)
-Unit Testing
-Integration Testing
-End to End Testing - e2e testing
+
+- Chunking
+- Code Spliting
+- Lazy Loading
+- Ondemand Loading
+- Dynamic Bundling
+- Dynamic Import
+- Redux ToolKit
+- Install @reduxjs/toolkit and react-redux
+- Build oue Store(redux store)
+- Connect our store to our app
+- Create Slice (cart slice)
+- Dispatch (Action)
+- Selector
+- Types of testing (developer)
+- Unit Testing
+- Integration Testing
+- End to End Testing - e2e testing

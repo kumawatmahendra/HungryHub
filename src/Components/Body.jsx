@@ -1,31 +1,45 @@
-import React, { useState } from 'react'
+import { useEffect, useState } from 'react'
 import RestaurantCard from './RestaurantCard'
-import resList from '../assets/mockData'
+import Shimmer from './Shimmer'
 
 function Body() {
-  const [data, setData] = useState(0)
+  const [listOfRestaurant, setListOfRestaurant] = useState([])
+  useEffect(() => {
+    fetchData()
+  }, [])
 
-  return (
+  const fetchData = async () => {
+    const data = await fetch('https://corsproxy.io/?url=https://www.swiggy.com/dapi/restaurants/list/v5?lat=23.02760&lng=72.58710&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING')
+    const json = await data.json()
+    console.log(json)
+    setListOfRestaurant(json?.data?.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants || [])
+  }
+  // Conditional Rendering
+  // if (listOfRestaurant.length == 0) {
+  //   return <Shimmer />
+  // }
+  return listOfRestaurant.length == 0 ? <Shimmer /> : (
     <div className="body">
       <div className="filter">
         <button className="filter-btn" onClick={() => {
-          let resList = resList.filter((res) => setData(res.info.avgRating > 4))
-        }} >Top Rated Restaurant</button>
+          const filteredList = listOfRestaurant.filter((res) => res.info.avgRating > 4)
+          setListOfRestaurant(filteredList)
+        }}
+        >Top Rated Restaurant</button>
       </div>
       <div className="res-container">
         {
           // not using keys (not acceptable) <<<< index as key <<<< unique id (best practice) 
-          resList.map((restaurant) =>
+          listOfRestaurant.map((restaurant) =>
             <RestaurantCard key={restaurant.info.id} resData={restaurant} />
-
           )
         }
-
-
-
       </div>
     </div>
   )
 }
 
 export default Body
+
+
+
