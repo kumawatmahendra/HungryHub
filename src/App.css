@@ -22,11 +22,11 @@
 
 .nav-items ul li {
   padding: 10px;
-  margin: 10px;
+  margin: 30px;
 }
 .res-card {
   width: 200px;
-  height: 300px;
+  height: 350px;
   background-color: #f0f0f0;
   padding: 5px;
   margin: 5px;
@@ -61,8 +61,29 @@
 }
 .shimmer-card {
   width: 200px;
-  height: 300px;
+  height: 350px;
   padding: 5px;
   margin: 5px;
   background-color: rgb(169, 161, 161);
+}
+
+.login {
+  padding: 0 20px;
+  background-color: white;
+  margin: auto;
+  font-size: 20px;
+  border: none;
+}
+
+.login:hover {
+  border: 1px solid gray;
+  cursor: pointer;
+}
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.search {
+  margin: 10px;
 }

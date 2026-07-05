@@ -1,8 +1,9 @@
-import React from 'react'
+import { useState } from 'react'
 import Logo from "../assets/Logo.png"
 
 
 function Header() {
+  const [btnName, setBtnName] = useState("Login")
   return (
     <div className="header">
       <div className='logo-container'>
@@ -14,6 +15,9 @@ function Header() {
           <li>About Us</li>
           <li>Contect Us</li>
           <li>Cart</li>
+          <button className='login' onClick={() => {
+            btnName === 'Login' ? setBtnName("LogOut") : setBtnName("Login")
+          }} >{btnName}</button>
         </ul>
       </div>
     </div>
