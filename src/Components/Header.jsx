@@ -5,9 +5,7 @@ import { Link } from 'react-router-dom'
 function Header() {
   const [btnName, setBtnName] = useState("Login")
 
-  useEffect(() => {
-    console.log("hello");
-  }, [])
+
   return (
     <div className="header">
       <div className='logo-container'>
@@ -15,9 +13,17 @@ function Header() {
       </div>
       <div className="nav-items">
         <ul>
-          <Link to={"/"}><li>Home</li></Link>
-          <Link to={'/about'} ><li>About Us</li> </Link>
-          <Link to="/contact"><li>Contect Us</li></Link>
+          <li>
+            <Link to={"/"}>Home</Link>
+          </li>
+          <li>
+            <Link to={'/about'} >About Us </Link>
+          </li>
+          <li>
+            <Link to={"/contact"}>Contect Us</Link>
+          </li>
+
+
           <li>Cart</li>
           <button className='login' onClick={() => {
             btnName === 'Login' ? setBtnName("LogOut") : setBtnName("Login")
